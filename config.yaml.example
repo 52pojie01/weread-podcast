@@ -1,0 +1,33 @@
+# WeRead Podcast 配置文件
+# 复制此文件为 config.yaml 并填写你的配置
+
+# 微信读书认证信息（三选一）
+# 方式1: 直接粘贴浏览器 Cookie 字符串
+cookie_string: ""
+
+# 方式2: 分别填写三个关键 Cookie
+wr_vid: ""
+wr_skey: ""
+wr_rt: ""
+
+# 播客设置
+podcast_title: "微信读书笔记"
+podcast_description: "将微信读书划线转化为播客音频，随时随地回顾读书笔记"
+podcast_author: "Your Name"
+podcast_base_url: "http://localhost:8080"
+
+# TTS 语音设置
+# 女声: zh-CN-XiaoxiaoNeural  男声: zh-CN-YunxiNeural
+voice: "zh-CN-XiaoxiaoNeural"
+
+# 划线组织方式: book (按书), date (按日期), random (随机)
+organize_by: "book"
+
+# 每期播客最多包含的划线数量
+max_highlights_per_episode: 30
+
+# 输出目录
+output_dir: "output"
+
+# HTTP 服务器端口
+server_port: 8080

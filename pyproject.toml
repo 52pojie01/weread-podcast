@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weread-podcast"
+version = "0.1.0"
+description = "将微信读书划线转换为播客音频"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.28",
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "edge-tts>=6.1",
+]
+
+[project.scripts]
+weread-podcast = "weread_podcast.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["weread_podcast*"]
